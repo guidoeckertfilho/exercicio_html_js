@@ -1,0 +1,84 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(255, 192, 203);
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#formulario {
+    width: 400px;
+    padding: 8px;
+    border: 4px solid rgba(0, 0, 0, 0.548);
+    border-radius: 5px;
+    background-color: rgb(255, 82, 226);
+}
+
+.numbs {
+    display: flex;
+    justify-content: space-around;
+}
+
+.numbs > input {
+    height: 40px;
+    max-width: 180px;
+    margin-bottom: 10px;
+    padding: 0px;
+    font-size: 20px;
+}
+
+.numbs > input::-webkit-inner-spin-button, input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.numbs > input:hover {
+    border: 2px solid rgb(83, 0, 56);
+}
+
+.numbs > input:focus {
+    outline-color: rgb(247, 0, 255);
+}
+
+form > button {
+    width: 100%;
+    height: 80px;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 154, 170, 0.863);
+    border-radius: 5px;
+    border-color: rgb(153, 0, 255);
+}
+
+form > button:hover {
+    cursor: pointer;
+    background-color: rgb(253, 166, 180);
+}
+
+p {
+    max-width: 400px;
+    padding: 5px;
+    margin-top: 12px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: white;
+    background-color: none;
+    border-radius: 5px;
+}
